@@ -1,0 +1,2 @@
+# WoraWorks Studio — Authorized Sellers for Apps (app-ads.txt)
+# AdMob publisher ID line will be added here once AdMob is activated.
