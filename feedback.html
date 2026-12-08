@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback &amp; Feature Requests — WoraWorks Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .fb-form { display: grid; gap: 14px; margin-top: 16px; }
+    .fb-form label { font-weight: 700; color: var(--teak-dark); display: block; margin-bottom: 4px; }
+    .fb-form select, .fb-form textarea, .fb-form input {
+      width: 100%; padding: 11px 12px; border-radius: 12px;
+      border: 1.5px solid rgba(107, 62, 38, 0.25); font-family: inherit; font-size: 1rem;
+      background: #fff; color: var(--ink);
+    }
+    .fb-btn {
+      background: var(--forest); color: #fff; border: none; border-radius: 14px;
+      padding: 14px 20px; font-size: 1rem; font-weight: 800; cursor: pointer;
+    }
+    .fb-btn:hover { background: #1e4231; }
+    .hint-box {
+      background: var(--paper-warm); border-radius: 14px; padding: 14px 16px;
+      font-size: 0.92rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">🪵 WoraWorks Studio</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <h1>💬 เสนอไอเดีย &amp; แจ้งปัญหา (Centralized Feedback Hub)</h1>
+      <p>ทุกความคิดเห็นของคุณช่วยให้แอปและเกมของ <strong>WoraWorks Studio</strong> ดีขึ้นและตรงใจผู้เล่นมากขึ้น! เลือกโปรเจกต์และหัวข้อด้านล่างเพื่อส่งถึงทีมพัฒนาโดยตรง</p>
+
+      <form class="fb-form" id="fbForm">
+        <div>
+          <label for="appSelect">โปรเจกต์ / แอปที่ใช้งาน (App / Game)</label>
+          <select id="appSelect">
+            <option value="Retro 90s: Classic Board Pack">รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s)</option>
+            <option value="Social Poker Mind Sport">Social Poker — Mind Sport (Coming Soon)</option>
+            <option value="WoraWorks Studio General">ข้อเสนอแนะทั่วไปถึง WoraWorks Studio</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="typeSelect">ประเภทข้อความ (Category)</label>
+          <select id="typeSelect">
+            <option value="Feature Request">💡 ขอเพิ่มเกมใหม่ / ฟีเจอร์ใหม่ (Feature Request)</option>
+            <option value="Bug Report">🐞 แจ้งปัญหาการใช้งาน / บั๊ก (Bug Report)</option>
+            <option value="Purchase Support">💳 สอบถามเรื่องการปลดล็อก / กู้คืนการซื้อ</option>
+            <option value="Compliment">⭐ คำแนะนำและกำลังใจ</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="deviceInput">รุ่นมือถือที่ใช้ (ไม่บังคับ — ช่วยให้แก้บั๊กไวขึ้น)</label>
+          <input id="deviceInput" type="text" placeholder="เช่น Samsung A27, Redmi Note 17, iPhone 15, iPad" />
+        </div>
+
+        <div>
+          <label for="msgInput">รายละเอียดข้อเสนอแนะ / สิ่งที่อยากให้เพิ่ม</label>
+          <textarea id="msgInput" rows="5" required placeholder="พิมพ์ไอเดียเกมยุค 90 ที่อยากให้เพิ่ม หรือรายละเอียดปัญหาที่พบได้เลยครับ..."></textarea>
+        </div>
+
+        <button class="fb-btn" type="submit">ส่งฟีดแบ็กถึง WoraWorks Studio (ทางอีเมล)</button>
+      </form>
+
+      <div class="hint-box" style="margin-top: 18px;">
+        <strong>หมายเหตุ:</strong> ระบบจะเปิดแอปอีเมลพร้อมติดแท็กหัวข้ออัตโนมัติส่งไปยัง
+        <strong>woraworks.studio@gmail.com</strong> (เพื่อให้เข้าหมวด <code>03-UserSupport</code> ทันที และคุณไม่จำเป็นต้องสมัครสมาชิกใดๆ)
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 WoraWorks Studio • <a href="index.html">Home</a> • <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    document.getElementById('fbForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const app = document.getElementById('appSelect').value;
+      const cat = document.getElementById('typeSelect').value;
+      const device = document.getElementById('deviceInput').value.trim() || 'Not specified';
+      const msg = document.getElementById('msgInput').value.trim();
+      const subject = encodeURIComponent(`[WoraWorks Feedback][${app}][${cat}]`);
+      const body = encodeURIComponent(
+        `App: ${app}\nCategory: ${cat}\nDevice: ${device}\n\nMessage:\n${msg}\n`
+      );
+      window.location.href = `mailto:woraworks.studio@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
