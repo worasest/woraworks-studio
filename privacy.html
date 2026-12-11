@@ -1,70 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th" data-lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — WoraWorks Studio</title>
+  <title data-th="นโยบายความเป็นส่วนตัว — WoraWorks Studio" data-en="Privacy Policy — WoraWorks Studio">นโยบายความเป็นส่วนตัว — WoraWorks Studio</title>
+  <meta name="description" content="Privacy Policy for WoraWorks Studio mobile games and apps, aligned with PDPA, GDPR, Google Play, and Apple App Store standards." />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get('lang');
+        var l = (p === 'en' || p === 'th') ? p : (localStorage.getItem('ww_studio_lang') || 'th');
+        document.documentElement.lang = l;
+        document.documentElement.dataset.lang = l;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
     <div class="nav-wrap">
       <a class="brand" href="index.html">🪵 WoraWorks Studio</a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+        <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+        <a href="privacy.html" class="active" aria-current="page" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+        <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms">ข้อกำหนดการใช้งาน</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-pill active" type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main>
-    <article class="doc-card">
-      <h1>Privacy Policy / นโยบายความเป็นส่วนตัว</h1>
-      <p><strong>Developer:</strong> WoraWorks Studio<br />
-         <strong>Applies to:</strong> Retro 90s: Classic Board Pack (<code>com.woraworks.retro90sgames</code>) and other apps published by WoraWorks Studio.<br />
-         <strong>Effective Date:</strong> December 7, 2026<br />
-         <strong>Contact:</strong> <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a>
+    <section class="page-hero">
+      <h1 data-th="🔒 นโยบายความเป็นส่วนตัว" data-en="🔒 Privacy Policy">🔒 นโยบายความเป็นส่วนตัว</h1>
+      <p data-th="WoraWorks Studio เคารพความเป็นส่วนตัวของคุณ ออกแบบแอปแบบเก็บข้อมูลให้น้อยที่สุด (Data Minimization) และสอดคล้องกับ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA) และ GDPR"
+         data-en="WoraWorks Studio respects your privacy with an Offline-First &amp; Data Minimization design aligned with PDPA, GDPR, and store policies.">
+        WoraWorks Studio เคารพความเป็นส่วนตัวของคุณ ออกแบบแอปแบบเก็บข้อมูลให้น้อยที่สุด (Data Minimization) และสอดคล้องกับ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA) และ GDPR
       </p>
+    </section>
 
-      <h2>1. Summary (English)</h2>
-      <p>WoraWorks Studio respects your privacy and builds apps with a strict <strong>Offline-First &amp; Data Minimization</strong> approach. We do not require account registration and we do not sell your personal information.</p>
+    <article class="doc-card">
+      <!-- ==================== THAI VERSION ==================== -->
+      <div data-lang-only="th">
+        <div class="meta-box">
+          <p><strong>ผู้พัฒนา:</strong> WoraWorks Studio</p>
+          <p><strong>ขอบเขตการใช้งาน:</strong> แอป <em>รวมมิตรเกมยุค 90: กระดานไทย</em> (<code>com.woraworks.retro90sgames</code>), <em>Social Poker — Mind Sport</em> และแอปอื่นๆ ที่เผยแพร่โดย WoraWorks Studio</p>
+          <p><strong>วันที่มีผลบังคับใช้:</strong> 7 ธันวาคม 2569 (อัปเดตล่าสุด 11 ธันวาคม 2569)</p>
+          <p><strong>ช่องทางติดต่อ:</strong> <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></p>
+        </div>
 
-      <h2>2. Data Stored Locally on Your Device</h2>
-      <ul>
-        <li>App preferences (such as selected language TH/EN), daily free pass count, unlocked game status, and local game scores are stored solely on your device using local storage.</li>
-        <li>Uninstalling the app clears local storage on your device. Purchased items can be restored anytime using the in-app <strong>Restore Purchases</strong> button via Google Play or Apple App Store.</li>
-      </ul>
+        <h2>1. หลักการคุ้มครองความเป็นส่วนตัว</h2>
+        <p>WoraWorks Studio พัฒนาเกมและแอปพลิเคชันภายใต้หลักการ <strong>Offline-First และเก็บข้อมูลให้น้อยที่สุดเท่าที่จำเป็น</strong> เราไม่บังคับให้ผู้ใช้สมัครสมาชิก ไม่เก็บข้อมูลบัตรเครดิต และไม่มีนโยบายขายข้อมูลส่วนบุคคลของคุณให้แก่บุคคลภายนอกโดยเด็ดขาด</p>
 
-      <h2>3. Third-Party Services (Ads, Purchases &amp; Crash Reporting)</h2>
-      <p>To keep apps reliable and support optional free-to-play features, our apps may integrate official platform SDKs:</p>
-      <ul>
-        <li><strong>Google Play Billing / Apple StoreKit:</strong> Processes optional one-time in-app purchases securely. WoraWorks Studio never sees or stores your credit card or payment details.</li>
-        <li><strong>Google AdMob (Optional Rewarded Ads only):</strong> If you voluntarily choose to watch a rewarded ad for extra free play passes, Google AdMob may collect non-personal device/ad identifiers subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-        <li><strong>Firebase Crashlytics (Error Diagnostics):</strong> Collects anonymized crash logs, device model, and OS version solely to fix bugs and improve stability. No passwords, emails, or personal files are logged.</li>
-      </ul>
+        <h2>2. ข้อมูลที่จัดเก็บเฉพาะในอุปกรณ์ของคุณ</h2>
+        <ul>
+          <li>การตั้งค่าแอป (เช่น ภาษาไทย/อังกฤษ และสถานะเสียงเอฟเฟกต์), จำนวนสิทธิ์เล่นฟรีรายวัน, สถานะเกมที่ปลดล็อก และสถิติการเล่น จะถูกบันทึกไว้<strong>เฉพาะในหน่วยความจำเครื่องของคุณเท่านั้น</strong></li>
+          <li>หากคุณถอนการติดตั้งแอป ข้อมูลในเครื่องจะถูกลบออกทั้งหมด โดยรายการที่เคยซื้อไว้สามารถกู้คืนได้ทุกเมื่อผ่านปุ่ม <strong>กู้คืนการซื้อ (Restore Purchases)</strong> ด้วยบัญชี Google Play หรือ Apple ID เดิมของคุณ</li>
+        </ul>
 
-      <h2>4. Children's Privacy</h2>
-      <p>We do not knowingly collect personally identifiable information from children under 13 (or the applicable age in your jurisdiction). If you believe a child has provided personal data to us directly, please contact <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> and we will promptly delete it.</p>
+        <h2>3. โหมดเล่นออนไลน์แบบห้องส่วนตัว (Social Poker — Mind Sport)</h2>
+        <ul>
+          <li>สำหรับเกมที่รองรับการสร้างห้องชวนเพื่อนเล่นแบบเรียลไทม์ (เช่น <em>Social Poker — Mind Sport</em>) เซิร์ฟเวอร์จะประมวลผลเฉพาะ<strong>ชื่อเล่นที่ผู้เล่นกรอกเอง</strong>, รหัสห้อง, และสถานะชิปจำลองชั่วคราวในหน่วยความจำระหว่างการแข่งขันเท่านั้น</li>
+          <li>ข้อมูลห้องเล่นจะถูกล้างออกอัตโนมัติเมื่อห้องปิดลง และไม่มีการเก็บข้อมูลบัญชีธนาคารหรือธุรกรรมเงินจริงใดๆ เนื่องจากเป็นเกมกีฬาฝึกสมองแบบชิปจำลอง 100%</li>
+        </ul>
 
-      <h2>5. Your Rights (PDPA / GDPR)</h2>
-      <p>You may contact us at <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> at any time to inquire about, request access to, or request deletion of any support correspondence you have sent us.</p>
+        <h2>4. บริการจากผู้ให้บริการภายนอก (Third-Party SDKs)</h2>
+        <p>เพื่อรักษาความเสถียรของแอปและรองรับระบบเล่นฟรีอย่างเป็นธรรม แอปอาจเชื่อมต่อกับบริการมาตรฐานของแพลตฟอร์มดังนี้:</p>
+        <ul>
+          <li><strong>Google Play Billing / Apple StoreKit:</strong> สำหรับดำเนินการซื้อแพ็กปลดล็อกครั้งเดียวอย่างปลอดภัย ทางสตูดิโอไม่สามารถมองเห็นหรือจัดเก็บหมายเลขบัตรเครดิต/ข้อมูลการชำระเงินของคุณได้</li>
+          <li><strong>Google AdMob (เฉพาะโฆษณาแบบกดดูตามสมัครใจ — Rewarded Ads เท่านั้น):</strong> หากคุณเลือกกดดูโฆษณาเองเพื่อรับสิทธิ์เล่นเพิ่ม Google AdMob อาจประมวลผลรหัสโฆษณาและข้อมูลอุปกรณ์แบบไม่ระบุตัวตนตาม <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a> (เราไม่มีโฆษณาแบนเนอร์หรือป๊อปอัปบังคับขัดจังหวะกลางเกม)</li>
+          <li><strong>Firebase Crashlytics (การตรวจสอบข้อผิดพลาด):</strong> อาจเก็บรายงานข้อผิดพลาด (Crash Log), รุ่นอุปกรณ์ และเวอร์ชันระบบปฏิบัติการแบบไม่ระบุตัวตน เพื่อช่วยทีมงานแก้ไขบั๊กให้แอปเสถียรขึ้น โดยไม่เก็บรหัสผ่าน อีเมล หรือไฟล์ส่วนตัว</li>
+        </ul>
 
-      <hr style="margin: 28px 0; border: none; border-top: 1px solid #e5ddd0;" />
+        <h2>5. ความเป็นส่วนตัวของเด็กและเยาวชน</h2>
+        <p>เราไม่มีเจตนาเก็บข้อมูลส่วนบุคคลที่ระบุตัวตนได้จากเด็กอายุต่ำกว่า 13 ปี (หรือเกณฑ์อายุตามกฎหมายท้องถิ่น) หากผู้ปกครองพบว่ามีการส่งข้อมูลส่วนบุคคลถึงเราโดยตรง กรุณาติดต่อ <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> เพื่อให้เราลบข้อมูลออกโดยเร็วที่สุด</p>
 
-      <h2>สรุปนโยบายความเป็นส่วนตัว (ภาษาไทย — สอดคล้อง PDPA)</h2>
-      <ul>
-        <li><strong>ไม่บังคับสมัครสมาชิกและไม่ขายข้อมูลส่วนตัว:</strong> แอป <em>รวมมิตรเกมยุค 90: กระดานไทย</em> ทำงานแบบ Offline-First เป็นหลัก</li>
-        <li><strong>ข้อมูลที่บันทึกในเครื่องของคุณเท่านั้น:</strong> ภาษาที่เลือก, ตั๋วเล่นฟรีรายวัน, สถานะเกมที่ปลดล็อก และสถิติการเล่น ถูกเก็บไว้เฉพาะในอุปกรณ์ของคุณ</li>
-        <li><strong>การชำระเงินและโฆษณา:</strong> การซื้อแพคปลดล็อกดำเนินการผ่านระบบ Google Play / Apple App Store โดยตรง (สตูดิโอไม่เห็นข้อมูลบัตรของคุณ) และโฆษณามีเฉพาะแบบกดดูตามสมัครใจ (Rewarded Ads) ผ่าน Google AdMob เท่านั้น</li>
-        <li><strong>การรายงานข้อผิดพลาด (Crashlytics):</strong> เก็บเฉพาะข้อมูลรุ่นเครื่อง เวอร์ชัน OS และบรรทัดที่เกิดข้อผิดพลาดโดยไม่ระบุตัวตน เพื่อนำไปแก้ไขปรับปรุงแอปให้เสถียรยิ่งขึ้น</li>
-        <li><strong>ติดต่อสอบถาม / ขอใช้สิทธิ์ PDPA:</strong> ส่งอีเมลมาที่ <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></li>
-      </ul>
+        <h2>6. สิทธิ์ของเจ้าของข้อมูล (PDPA / GDPR)</h2>
+        <p>คุณสามารถติดต่อเราได้ตลอดเวลาที่ <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> เพื่อสอบถาม ขอดู หรือขอให้ลบประวัติอีเมลติดต่อฝ่ายสนับสนุนที่คุณเคยส่งมาถึงสตูดิโอ</p>
+      </div>
+
+      <!-- ==================== ENGLISH VERSION ==================== -->
+      <div data-lang-only="en">
+        <div class="meta-box">
+          <p><strong>Developer:</strong> WoraWorks Studio</p>
+          <p><strong>Applies to:</strong> <em>Retro 90s: Classic Board Pack</em> (<code>com.woraworks.retro90sgames</code>), <em>Social Poker — Mind Sport</em>, and other apps published by WoraWorks Studio.</p>
+          <p><strong>Effective Date:</strong> December 7, 2026 (Last updated: December 11, 2026)</p>
+          <p><strong>Contact:</strong> <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></p>
+        </div>
+
+        <h2>1. Privacy Commitment</h2>
+        <p>WoraWorks Studio respects your privacy and builds apps with a strict <strong>Offline-First &amp; Data Minimization</strong> philosophy. We do not require account registration, we never collect payment card details, and we never sell your personal information.</p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <ul>
+          <li>App preferences (such as selected language TH/EN and audio settings), daily free pass count, unlocked game status, and local statistics are stored <strong>solely on your device</strong> using local storage.</li>
+          <li>Uninstalling the app removes local storage from your device. Purchased unlocks can be restored anytime via the in-app <strong>Restore Purchases</strong> button through Google Play or the Apple App Store.</li>
+        </ul>
+
+        <h2>3. Ephemeral Room State for Online Mind-Sport Games</h2>
+        <ul>
+          <li>For real-time private-table games (such as <em>Social Poker — Mind Sport</em>), the game server processes only your chosen display nickname, room code, and temporary virtual chip state in memory during active matches.</li>
+          <li>Room state is cleared automatically when the session ends. No banking, wallet, or real-money wagering data is ever collected.</li>
+        </ul>
+
+        <h2>4. Third-Party Platform Services</h2>
+        <p>To keep apps reliable and support fair free-to-play features, our apps may integrate official platform SDKs:</p>
+        <ul>
+          <li><strong>Google Play Billing / Apple StoreKit:</strong> Processes optional one-time in-app purchases securely. WoraWorks Studio never sees or stores your credit card or payment credentials.</li>
+          <li><strong>Google AdMob (Optional Rewarded Ads only):</strong> If you voluntarily choose to watch a rewarded ad for extra daily play passes, Google AdMob may collect non-personal device/ad identifiers subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We do not use forced popup or banner ads.</li>
+          <li><strong>Firebase Crashlytics (Error Diagnostics):</strong> Collects anonymized crash logs, device model, and OS version solely to fix bugs and improve stability. No passwords, emails, or personal files are logged.</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>We do not knowingly collect personally identifiable information from children under 13 (or the applicable age in your jurisdiction). If you believe a child has provided personal data to us directly, please contact <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> and we will promptly delete it.</p>
+
+        <h2>6. Your Rights (PDPA / GDPR)</h2>
+        <p>You may contact us at <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> at any time to inquire about, request access to, or request deletion of any support correspondence you have sent us.</p>
+      </div>
     </article>
   </main>
 
   <footer>
-    © 2026 WoraWorks Studio • <a href="index.html">Home</a> • <a href="terms.html">Terms of Service</a>
+    <span>© 2026 WoraWorks Studio</span>
+    <span class="footer-links">
+      <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+      <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+      <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+      <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms of Service">ข้อกำหนดการใช้งาน</a>
+      <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener">YouTube</a>
+    </span>
   </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>

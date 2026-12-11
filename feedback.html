@@ -1,101 +1,142 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Feedback &amp; Feature Requests — WoraWorks Studio</title>
+  <title data-th="เสนอไอเดีย &amp; แจ้งปัญหา — WoraWorks Studio" data-en="Feedback &amp; Support — WoraWorks Studio">เสนอไอเดีย &amp; แจ้งปัญหา — WoraWorks Studio</title>
+  <meta name="description" content="Centralized Feedback Hub for WoraWorks Studio — submit feature requests, bug reports, or purchase support inquiries." />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get('lang');
+        var l = (p === 'en' || p === 'th') ? p : (localStorage.getItem('ww_studio_lang') || 'th');
+        document.documentElement.lang = l;
+        document.documentElement.dataset.lang = l;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
-  <style>
-    .fb-form { display: grid; gap: 14px; margin-top: 16px; }
-    .fb-form label { font-weight: 700; color: var(--teak-dark); display: block; margin-bottom: 4px; }
-    .fb-form select, .fb-form textarea, .fb-form input {
-      width: 100%; padding: 11px 12px; border-radius: 12px;
-      border: 1.5px solid rgba(107, 62, 38, 0.25); font-family: inherit; font-size: 1rem;
-      background: #fff; color: var(--ink);
-    }
-    .fb-btn {
-      background: var(--forest); color: #fff; border: none; border-radius: 14px;
-      padding: 14px 20px; font-size: 1rem; font-weight: 800; cursor: pointer;
-    }
-    .fb-btn:hover { background: #1e4231; }
-    .hint-box {
-      background: var(--paper-warm); border-radius: 14px; padding: 14px 16px;
-      font-size: 0.92rem; color: var(--muted);
-    }
-  </style>
 </head>
 <body>
   <header>
     <div class="nav-wrap">
       <a class="brand" href="index.html">🪵 WoraWorks Studio</a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="feedback.html">Feedback</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+        <a href="feedback.html" class="active" aria-current="page" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+        <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+        <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms">ข้อกำหนดการใช้งาน</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-pill active" type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main>
-    <article class="doc-card">
-      <h1>💬 เสนอไอเดีย &amp; แจ้งปัญหา (Centralized Feedback Hub)</h1>
-      <p>ทุกความคิดเห็นของคุณช่วยให้แอปและเกมของ <strong>WoraWorks Studio</strong> ดีขึ้นและตรงใจผู้เล่นมากขึ้น! เลือกโปรเจกต์และหัวข้อด้านล่างเพื่อส่งถึงทีมพัฒนาโดยตรง</p>
+    <section class="page-hero">
+      <h1 data-th="💬 เสนอไอเดีย &amp; แจ้งปัญหา" data-en="💬 Feedback &amp; Feature Requests">💬 เสนอไอเดีย &amp; แจ้งปัญหา</h1>
+      <p data-th="ทุกความคิดเห็นของคุณช่วยให้เกมและแอปของ WoraWorks Studio สนุก ลื่นไหล และตรงใจผู้เล่นมากขึ้น เลือกโปรเจกต์และรายละเอียดด้านล่างเพื่อส่งถึงทีมพัฒนาโดยตรง"
+         data-en="Your ideas and bug reports directly shape future updates from WoraWorks Studio. Choose an app and category below to reach our team directly.">
+        ทุกความคิดเห็นของคุณช่วยให้เกมและแอปของ WoraWorks Studio สนุก ลื่นไหล และตรงใจผู้เล่นมากขึ้น เลือกโปรเจกต์และรายละเอียดด้านล่างเพื่อส่งถึงทีมพัฒนาโดยตรง
+      </p>
+    </section>
 
+    <article class="doc-card">
       <form class="fb-form" id="fbForm">
         <div>
-          <label for="appSelect">โปรเจกต์ / แอปที่ใช้งาน (App / Game)</label>
+          <label for="appSelect" data-th="โปรเจกต์ / แอปที่ใช้งาน" data-en="App / Project">โปรเจกต์ / แอปที่ใช้งาน</label>
           <select id="appSelect">
-            <option value="Retro 90s: Classic Board Pack">รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s)</option>
-            <option value="Social Poker Mind Sport">Social Poker — Mind Sport (Coming Soon)</option>
-            <option value="WoraWorks Studio General">ข้อเสนอแนะทั่วไปถึง WoraWorks Studio</option>
+            <option value="Retro 90s: Classic Board Pack"
+                    data-th="รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s: Classic Board Pack)"
+                    data-en="Retro 90s: Classic Board Pack (7 Classic Games)">รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s: Classic Board Pack)</option>
+            <option value="Social Poker Mind Sport"
+                    data-th="Social Poker — Mind Sport (โป๊กเกอร์กีฬาสมอง ชิปจำลอง)"
+                    data-en="Social Poker — Mind Sport (Play-Money Texas Hold'em)">Social Poker — Mind Sport (โป๊กเกอร์กีฬาสมอง ชิปจำลอง)</option>
+            <option value="WoraWorks Studio General"
+                    data-th="ข้อเสนอแนะทั่วไปถึง WoraWorks Studio"
+                    data-en="General Feedback for WoraWorks Studio">ข้อเสนอแนะทั่วไปถึง WoraWorks Studio</option>
           </select>
         </div>
 
         <div>
-          <label for="typeSelect">ประเภทข้อความ (Category)</label>
+          <label for="typeSelect" data-th="ประเภทข้อความ" data-en="Category">ประเภทข้อความ</label>
           <select id="typeSelect">
-            <option value="Feature Request">💡 ขอเพิ่มเกมใหม่ / ฟีเจอร์ใหม่ (Feature Request)</option>
-            <option value="Bug Report">🐞 แจ้งปัญหาการใช้งาน / บั๊ก (Bug Report)</option>
-            <option value="Purchase Support">💳 สอบถามเรื่องการปลดล็อก / กู้คืนการซื้อ</option>
-            <option value="Compliment">⭐ คำแนะนำและกำลังใจ</option>
+            <option value="Feature Request"
+                    data-th="💡 ขอเพิ่มเกมใหม่ / ฟีเจอร์ใหม่"
+                    data-en="💡 Feature or New Game Request">💡 ขอเพิ่มเกมใหม่ / ฟีเจอร์ใหม่</option>
+            <option value="Bug Report"
+                    data-th="🐞 แจ้งปัญหาการใช้งาน / บั๊ก"
+                    data-en="🐞 Bug Report / Issue">🐞 แจ้งปัญหาการใช้งาน / บั๊ก</option>
+            <option value="Purchase Support"
+                    data-th="💳 สอบถามเรื่องการปลดล็อก / กู้คืนการซื้อ"
+                    data-en="💳 Unlock / Restore Purchases Support">💳 สอบถามเรื่องการปลดล็อก / กู้คืนการซื้อ</option>
+            <option value="Compliment"
+                    data-th="⭐ คำแนะนำและกำลังใจ"
+                    data-en="⭐ General Suggestion or Praise">⭐ คำแนะนำและกำลังใจ</option>
           </select>
         </div>
 
         <div>
-          <label for="deviceInput">รุ่นมือถือที่ใช้ (ไม่บังคับ — ช่วยให้แก้บั๊กไวขึ้น)</label>
-          <input id="deviceInput" type="text" placeholder="เช่น Samsung A27, Redmi Note 17, iPhone 15, iPad" />
+          <label for="deviceInput" data-th="รุ่นอุปกรณ์ที่ใช้ (ไม่บังคับ — ช่วยให้ทีมงานแก้ปัญหาได้ไวขึ้น)" data-en="Device Model (Optional — helps us reproduce issues faster)">รุ่นอุปกรณ์ที่ใช้ (ไม่บังคับ — ช่วยให้ทีมงานแก้ปัญหาได้ไวขึ้น)</label>
+          <input id="deviceInput" type="text"
+                 placeholder="เช่น Samsung Galaxy A27, Redmi Note 17, iPhone 15, iPad"
+                 data-placeholder-th="เช่น Samsung Galaxy A27, Redmi Note 17, iPhone 15, iPad"
+                 data-placeholder-en="e.g., Samsung Galaxy A27, Redmi Note 17, iPhone 15, iPad" />
         </div>
 
         <div>
-          <label for="msgInput">รายละเอียดข้อเสนอแนะ / สิ่งที่อยากให้เพิ่ม</label>
-          <textarea id="msgInput" rows="5" required placeholder="พิมพ์ไอเดียเกมยุค 90 ที่อยากให้เพิ่ม หรือรายละเอียดปัญหาที่พบได้เลยครับ..."></textarea>
+          <label for="msgInput" data-th="รายละเอียดข้อเสนอแนะ / ปัญหาที่พบ" data-en="Details of Your Suggestion or Issue">รายละเอียดข้อเสนอแนะ / ปัญหาที่พบ</label>
+          <textarea id="msgInput" rows="5" required
+                    placeholder="พิมพ์ไอเดียเกมยุค 90 ที่อยากให้เพิ่ม หรือรายละเอียดปัญหาที่พบได้เลยครับ..."
+                    data-placeholder-th="พิมพ์ไอเดียเกมยุค 90 ที่อยากให้เพิ่ม หรือรายละเอียดปัญหาที่พบได้เลยครับ..."
+                    data-placeholder-en="Share a classic game idea you'd love to see, or describe any issue you encountered..."></textarea>
         </div>
 
-        <button class="fb-btn" type="submit">ส่งฟีดแบ็กถึง WoraWorks Studio (ทางอีเมล)</button>
+        <button class="fb-btn" type="submit"
+                data-th="📧 ส่งฟีดแบ็กถึง WoraWorks Studio (ผ่านแอปอีเมล)"
+                data-en="📧 Send Feedback to WoraWorks Studio (via Email)">
+          📧 ส่งฟีดแบ็กถึง WoraWorks Studio (ผ่านแอปอีเมล)
+        </button>
       </form>
 
       <div class="hint-box" style="margin-top: 18px;">
-        <strong>หมายเหตุ:</strong> ระบบจะเปิดแอปอีเมลพร้อมติดแท็กหัวข้ออัตโนมัติส่งไปยัง
-        <strong>woraworks.studio@gmail.com</strong> (เพื่อให้เข้าหมวด <code>03-UserSupport</code> ทันที และคุณไม่จำเป็นต้องสมัครสมาชิกใดๆ)
+        <div data-lang-only="th">
+          <strong>หมายเหตุ:</strong> เมื่อกดส่ง ระบบจะเปิดแอปอีเมลบนเครื่องของคุณพร้อมใส่หัวข้อจัดหมวดหมู่อัตโนมัติส่งไปยัง
+          <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> โดยไม่ต้องสมัครสมาชิกและไม่มีการเก็บข้อมูลไว้บนหน้าเว็บนี้
+        </div>
+        <div data-lang-only="en">
+          <strong>Note:</strong> Clicking send opens your default email app with a pre-tagged subject addressed to
+          <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a>. No account sign-up is required and nothing is stored on this webpage.
+        </div>
       </div>
     </article>
   </main>
 
   <footer>
-    © 2026 WoraWorks Studio • <a href="index.html">Home</a> • <a href="privacy.html">Privacy Policy</a>
+    <span>© 2026 WoraWorks Studio</span>
+    <span class="footer-links">
+      <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+      <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+      <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+      <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms of Service">ข้อกำหนดการใช้งาน</a>
+      <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener">YouTube</a>
+    </span>
   </footer>
 
+  <script src="site.js"></script>
   <script>
-    document.getElementById('fbForm').addEventListener('submit', function(e) {
+    document.getElementById('fbForm').addEventListener('submit', function (e) {
       e.preventDefault();
       const app = document.getElementById('appSelect').value;
       const cat = document.getElementById('typeSelect').value;
       const device = document.getElementById('deviceInput').value.trim() || 'Not specified';
       const msg = document.getElementById('msgInput').value.trim();
+      const lang = (window.WoraWorksI18n && window.WoraWorksI18n.getLang()) || 'th';
       const subject = encodeURIComponent(`[WoraWorks Feedback][${app}][${cat}]`);
       const body = encodeURIComponent(
-        `App: ${app}\nCategory: ${cat}\nDevice: ${device}\n\nMessage:\n${msg}\n`
+        `App: ${app}\nCategory: ${cat}\nLanguage: ${lang.toUpperCase()}\nDevice: ${device}\n\nMessage:\n${msg}\n`
       );
       window.location.href = `mailto:woraworks.studio@gmail.com?subject=${subject}&body=${body}`;
     });

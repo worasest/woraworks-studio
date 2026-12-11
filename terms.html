@@ -1,53 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th" data-lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — WoraWorks Studio</title>
+  <title data-th="ข้อกำหนดการใช้งาน — WoraWorks Studio" data-en="Terms of Service — WoraWorks Studio">ข้อกำหนดการใช้งาน — WoraWorks Studio</title>
+  <meta name="description" content="Terms of Service for WoraWorks Studio games and mobile applications." />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get('lang');
+        var l = (p === 'en' || p === 'th') ? p : (localStorage.getItem('ww_studio_lang') || 'th');
+        document.documentElement.lang = l;
+        document.documentElement.dataset.lang = l;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
     <div class="nav-wrap">
       <a class="brand" href="index.html">🪵 WoraWorks Studio</a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+        <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+        <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+        <a href="terms.html" class="active" aria-current="page" data-th="ข้อกำหนดการใช้งาน" data-en="Terms">ข้อกำหนดการใช้งาน</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-pill active" type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main>
+    <section class="page-hero">
+      <h1 data-th="📜 ข้อกำหนดการใช้งาน" data-en="📜 Terms of Service">📜 ข้อกำหนดการใช้งาน</h1>
+      <p data-th="เงื่อนไขการใช้งานเกมและแอปพลิเคชันทั้งหมดภายใต้ WoraWorks Studio เพื่อความโปร่งใส ยุติธรรม และปลอดภัยสำหรับผู้เล่นทุกคน"
+         data-en="Clear, fair terms governing all games and applications published by WoraWorks Studio.">
+        เงื่อนไขการใช้งานเกมและแอปพลิเคชันทั้งหมดภายใต้ WoraWorks Studio เพื่อความโปร่งใส ยุติธรรม และปลอดภัยสำหรับผู้เล่นทุกคน
+      </p>
+    </section>
+
     <article class="doc-card">
-      <h1>Terms of Service / ข้อกำหนดการใช้งาน</h1>
-      <p><strong>Developer:</strong> WoraWorks Studio • <strong>Effective Date:</strong> December 7, 2026</p>
+      <!-- ==================== THAI VERSION ==================== -->
+      <div data-lang-only="th">
+        <div class="meta-box">
+          <p><strong>ผู้พัฒนา:</strong> WoraWorks Studio</p>
+          <p><strong>วันที่มีผลบังคับใช้:</strong> 7 ธันวาคม 2569 (อัปเดตล่าสุด 11 ธันวาคม 2569)</p>
+          <p><strong>ติดต่อสอบถาม:</strong> <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></p>
+        </div>
 
-      <h2>1. Entertainment &amp; Fair Play</h2>
-      <p>All games published by WoraWorks Studio (including <em>Retro 90s: Classic Board Pack</em>) are provided strictly for personal entertainment and mind-sport enjoyment. No real-money gambling, cash-out, or real-world wagering is offered or permitted.</p>
+        <h2>1. เพื่อความบันเทิงและกีฬาฝึกสมองเท่านั้น (ไม่มีการพนันเงินจริง)</h2>
+        <p>เกมและแอปทั้งหมดที่เผยแพร่โดย WoraWorks Studio (รวมถึง <em>รวมมิตรเกมยุค 90: กระดานไทย</em> และ <em>Social Poker — Mind Sport</em>) จัดทำขึ้นเพื่อความบันเทิงในครอบครัวและการฝึกทักษะสมองเท่านั้น <strong>ไม่มีระบบการพนันด้วยเงินจริง ไม่มีการแลกชิปเป็นเงินสด และไม่อนุญาตให้นำไปใช้เล่นเดิมพันมูลค่าจริงในทุกรูปแบบ</strong></p>
 
-      <h2>2. In-App Purchases &amp; Restore</h2>
-      <p>Optional single-game unlocks and Full Pack unlocks are one-time digital purchases processed through Google Play or the Apple App Store. Refunds follow the respective store's refund policy. Previously unlocked items can be restored using the in-app <strong>Restore Purchases</strong> button on devices signed into the same store account.</p>
+        <h2>2. การซื้อภายในแอปและการกู้คืนสิทธิ์</h2>
+        <ul>
+          <li>การปลดล็อกเกมแบบรายเกมหรือแบบเหมาแพ็กเป็นการชำระเงินดิจิทัลครั้งเดียว (One-Time Purchase) ผ่านระบบชำระเงินทางการของ Google Play หรือ Apple App Store</li>
+          <li>การขอคืนเงิน (Refund) เป็นไปตามนโยบายและเงื่อนไขของ Google Play หรือ Apple App Store ที่ท่านทำรายการ</li>
+          <li>หากเปลี่ยนเครื่องหรือติดตั้งแอปใหม่ ท่านสามารถกดปุ่ม <strong>กู้คืนการซื้อ (Restore Purchases)</strong> ภายในแอปด้วยบัญชี Store เดิมเพื่อรับสิทธิ์ใช้งานต่อได้ทันทีโดยไม่ต้องชำระซ้ำ</li>
+        </ul>
 
-      <h2>3. Intellectual Property</h2>
-      <p>Traditional board and paper game mechanics are public domain. All original source code, graphics, layouts, and branding created by WoraWorks Studio remain the property of WoraWorks Studio. Open-source licenses for third-party libraries are accessible inside each app's Settings screen.</p>
+        <h2>3. ทรัพย์สินทางปัญญาและโอเพ่นซอร์ส</h2>
+        <p>กติกาดั้งเดิมของเกมกระดานพื้นบ้านเป็นสมบัติสาธารณะ ส่วนซอร์สโค้ดต้นฉบับ งานกราฟิก เสียงสังเคราะห์ การออกแบบหน้าจอ และเครื่องหมายการค้า <strong>WoraWorks Studio</strong> เป็นลิขสิทธิ์ของ WoraWorks Studio รายการสัญญาอนุญาตโอเพ่นซอร์สของไลบรารีที่ใช้สามารถตรวจสอบได้จากเมนูการตั้งค่าภายในแอป</p>
 
-      <h2>4. Contact</h2>
-      <p>Questions about these terms? Email us at <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a>.</p>
+        <h2>4. การปรับปรุงและพัฒนาอย่างต่อเนื่อง</h2>
+        <p>WoraWorks Studio ขอสงวนสิทธิ์ในการปรับปรุงฟีเจอร์ แก้ไขข้อบกพร่อง หรืออัปเดตข้อกำหนดการใช้งานให้ทันสมัยตามกฎหมายและนโยบายของแพลตฟอร์ม โดยจะระบุวันที่อัปเดตล่าสุดไว้ด้านบนของหน้านี้เสมอ</p>
 
-      <hr style="margin: 28px 0; border: none; border-top: 1px solid #e5ddd0;" />
+        <h2>5. ช่องทางการติดต่อ</h2>
+        <p>หากมีคำถามเกี่ยวกับข้อกำหนดการใช้งาน สามารถส่งอีเมลมาได้ที่ <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> หรือแจ้งผ่านหน้า <a href="feedback.html">เสนอไอเดีย / แจ้งปัญหา</a></p>
+      </div>
 
-      <h2>สรุปข้อกำหนดการใช้งาน (ภาษาไทย)</h2>
-      <ul>
-        <li>เกมทั้งหมดของ <strong>WoraWorks Studio</strong> จัดทำขึ้นเพื่อความบันเทิงและฝึกทักษะสมองเท่านั้น ไม่มีการพนันด้วยเงินจริง</li>
-        <li>การปลดล็อกเกมแบบรายเกมหรือเหมาแพคเป็นการชำระเงินครั้งเดียวผ่าน Google Play / Apple App Store และสามารถกด <strong>กู้คืนการซื้อ (Restore Purchases)</strong> ได้เมื่อเปลี่ยนเครื่อง</li>
-        <li>หากมีข้อสงสัยติดต่อได้ที่ <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></li>
-      </ul>
+      <!-- ==================== ENGLISH VERSION ==================== -->
+      <div data-lang-only="en">
+        <div class="meta-box">
+          <p><strong>Developer:</strong> WoraWorks Studio</p>
+          <p><strong>Effective Date:</strong> December 7, 2026 (Last updated: December 11, 2026)</p>
+          <p><strong>Contact:</strong> <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a></p>
+        </div>
+
+        <h2>1. Entertainment &amp; Mind-Sport Fair Play</h2>
+        <p>All games published by WoraWorks Studio (including <em>Retro 90s: Classic Board Pack</em> and <em>Social Poker — Mind Sport</em>) are provided strictly for personal entertainment, family play, and mind-sport enjoyment. <strong>No real-money gambling, cash-out, or real-world wagering is offered or permitted.</strong></p>
+
+        <h2>2. In-App Purchases &amp; Restore</h2>
+        <ul>
+          <li>Optional single-game unlocks and Full Pack unlocks are one-time digital purchases processed securely through Google Play or the Apple App Store.</li>
+          <li>Refund requests are governed by the respective refund policy of Google Play or the Apple App Store.</li>
+          <li>Previously unlocked items can be restored anytime using the in-app <strong>Restore Purchases</strong> button on devices signed into the same store account.</li>
+        </ul>
+
+        <h2>3. Intellectual Property &amp; Open-Source Licenses</h2>
+        <p>Traditional board and paper game rules are in the public domain. All original source code, visual artwork, synthesized audio, UI layouts, and branding created by WoraWorks Studio remain the intellectual property of WoraWorks Studio. Third-party open-source licenses are viewable inside each app's Settings screen.</p>
+
+        <h2>4. Updates &amp; Modifications</h2>
+        <p>WoraWorks Studio may update features, fix issues, or revise these Terms of Service to stay aligned with applicable laws and store guidelines. The latest revision date is always displayed at the top of this page.</p>
+
+        <h2>5. Contact</h2>
+        <p>Questions about these terms? Email us at <a href="mailto:woraworks.studio@gmail.com">woraworks.studio@gmail.com</a> or visit our <a href="feedback.html">Feedback Hub</a>.</p>
+      </div>
     </article>
   </main>
 
   <footer>
-    © 2026 WoraWorks Studio • <a href="index.html">Home</a> • <a href="privacy.html">Privacy Policy</a>
+    <span>© 2026 WoraWorks Studio</span>
+    <span class="footer-links">
+      <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+      <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+      <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+      <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms of Service">ข้อกำหนดการใช้งาน</a>
+      <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener">YouTube</a>
+    </span>
   </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>

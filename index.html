@@ -1,22 +1,35 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WoraWorks Studio — Craft Mobile Games &amp; Utility Apps</title>
-  <meta name="description" content="WoraWorks Studio — Independent mobile studio in Thailand crafting offline-friendly classic board games and lightweight apps." />
+  <title data-th="WoraWorks Studio — สตูดิโอเกมกระดานคลาสสิกและแอปคุณภาพ" data-en="WoraWorks Studio — Craft Mobile Games &amp; Utility Apps">WoraWorks Studio — สตูดิโอเกมกระดานคลาสสิกและแอปคุณภาพ</title>
+  <meta name="description" content="WoraWorks Studio — Independent mobile studio in Thailand crafting offline-friendly classic board games, mind-sport play-money poker, and lightweight everyday apps." />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get('lang');
+        var l = (p === 'en' || p === 'th') ? p : (localStorage.getItem('ww_studio_lang') || 'th');
+        document.documentElement.lang = l;
+        document.documentElement.dataset.lang = l;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
     <div class="nav-wrap">
       <a class="brand" href="index.html">🪵 WoraWorks Studio</a>
-      <nav class="nav-links">
-        <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
-        <a href="feedback.html" data-th="เสนอไอเดีย/แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย/แจ้งปัญหา</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+        <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
         <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
         <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms">ข้อกำหนดการใช้งาน</a>
-        <button class="lang-btn" id="langToggle" type="button">EN</button>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-pill active" type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
+          <button class="lang-pill" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -24,13 +37,13 @@
   <main>
     <section class="hero">
       <div>
-        <h1 data-th="WoraWorks Studio" data-en="WoraWorks Studio">WoraWorks Studio</h1>
-        <p data-th="สตูดิโอพัฒนาแอปและเกมอิสระจากประเทศไทย มุ่งเน้นสร้างเกมกระดานคลาสสิกและแอปคุณภาพสูงที่ลื่นไหล ประหยัดแบตเตอรี่ ใช้งานง่าย และปลอดภัยสำหรับทุกคนในครอบครัว"
-           data-en="Independent mobile studio from Thailand crafting lightweight, offline-friendly classic board games and everyday apps with zero forced popup ads.">
-          สตูดิโอพัฒนาแอปและเกมอิสระจากประเทศไทย มุ่งเน้นสร้างเกมกระดานคลาสสิกและแอปคุณภาพสูงที่ลื่นไหล ประหยัดแบตเตอรี่ ใช้งานง่าย และปลอดภัยสำหรับทุกคนในครอบครัว
+        <h1>WoraWorks Studio</h1>
+        <p data-th="สตูดิโอพัฒนาแอปและเกมอิสระจากประเทศไทย มุ่งเน้นสร้างเกมกระดานคลาสสิก กีฬาฝึกสมอง และแอปคุณภาพสูงที่ลื่นไหล ประหยัดแบตเตอรี่ ใช้งานง่าย และปลอดภัยสำหรับทุกคนในครอบครัว"
+           data-en="Independent mobile studio from Thailand crafting lightweight, offline-friendly classic board games, mind-sport social games, and everyday apps with zero forced popup ads.">
+          สตูดิโอพัฒนาแอปและเกมอิสระจากประเทศไทย มุ่งเน้นสร้างเกมกระดานคลาสสิก กีฬาฝึกสมอง และแอปคุณภาพสูงที่ลื่นไหล ประหยัดแบตเตอรี่ ใช้งานง่าย และปลอดภัยสำหรับทุกคนในครอบครัว
         </p>
         <div class="badge-row">
-          <span class="badge" data-th="✓ เล่นออฟไลน์ 100%" data-en="✓ 100% Offline-First">✓ เล่นออฟไลน์ 100%</span>
+          <span class="badge" data-th="✓ เล่นออฟไลน์ได้จริง" data-en="✓ Offline-First Design">✓ เล่นออฟไลน์ได้จริง</span>
           <span class="badge" data-th="✓ ไม่มีโฆษณาเด้งกวนใจ" data-en="✓ No Forced Popup Ads">✓ ไม่มีโฆษณาเด้งกวนใจ</span>
           <span class="badge" data-th="✓ 2 ภาษา ไทย / EN" data-en="✓ Bilingual TH / EN">✓ 2 ภาษา ไทย / EN</span>
           <span class="badge" data-th="✓ ลื่นไหล &amp; ประหยัดแบต" data-en="✓ Fast &amp; Battery-Friendly">✓ ลื่นไหล &amp; ประหยัดแบต</span>
@@ -39,18 +52,33 @@
       <img class="hero-icon" src="assets/retro90s_icon.png" alt="Retro 90s: Classic Board Pack Icon" />
     </section>
 
-    <h2 class="section-title" data-th="โปรเจกต์เปิดตัว — รวมมิตรเกมยุค 90: กระดานไทย" data-en="Featured Release — Retro 90s: Classic Board Pack">
-      โปรเจกต์เปิดตัว — รวมมิตรเกมยุค 90: กระดานไทย
+    <h2 class="section-title" data-th="ผลงานของ WoraWorks Studio" data-en="Our Games &amp; Projects">
+      ผลงานของ WoraWorks Studio
     </h2>
-    <div class="card">
-      <h3 data-th="Retro 90s: Classic Board Pack (รวมมิตรเกมยุค 90: กระดานไทย)"
-          data-en="Retro 90s: Classic Board Pack">
-        Retro 90s: Classic Board Pack (รวมมิตรเกมยุค 90: กระดานไทย)
-      </h3>
-      <p data-th="กล่องรวม 7 เกมกระดานไทยและเกมสมุดกราฟยุค 90 ในแอปเดียว: โอเอกซ์ (3×3 &amp; 9×9), ลากเส้นปิดกล่อง, หมากฮอสไทยแท้, หมากหนีบ, บันไดงู (1–4 คน), อักษรไขว้ 2 ภาษา (ไทย/อังกฤษ) และหมากรุกไทย 3D รองรับทั้งเล่นกับบอท 3 ระดับและเล่น 2–4 คนบนเครื่องเดียวกัน — เร็วๆ นี้บน Google Play และ App Store!"
-         data-en="Seven timeless Thai heritage &amp; 90s paper games in one cozy offline pack: Tic-Tac-Toe &amp; 9×9 5-in-a-Row, Dots &amp; Boxes, Authentic Thai Checkers (Mak Hot), Mak Neep, Snakes &amp; Ladders (1–4P), Bilingual Crossword (TH/EN), and 3D Thai Chess (Makruk). Play offline vs 3-level AI or Pass &amp; Play on one device — coming soon on Google Play &amp; App Store!">
-        กล่องรวม 7 เกมกระดานไทยและเกมสมุดกราฟยุค 90 ในแอปเดียว: โอเอกซ์ (3×3 &amp; 9×9), ลากเส้นปิดกล่อง, หมากฮอสไทยแท้, หมากหนีบ, บันไดงู (1–4 คน), อักษรไขว้ 2 ภาษา (ไทย/อังกฤษ) และหมากรุกไทย 3D รองรับทั้งเล่นกับบอท 3 ระดับและเล่น 2–4 คนบนเครื่องเดียวกัน — เร็วๆ นี้บน Google Play และ App Store!
-      </p>
+    <div class="grid-2">
+      <div class="card">
+        <span class="tag-pill live" data-th="โปรเจกต์เปิดตัว • เตรียมเปิดทดสอบบน Google Play" data-en="Featured Launch • Preparing Google Play Closed Testing">โปรเจกต์เปิดตัว • เตรียมเปิดทดสอบบน Google Play</span>
+        <h3 data-th="รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s: Classic Board Pack)"
+            data-en="Retro 90s: Classic Board Pack">
+          รวมมิตรเกมยุค 90: กระดานไทย (Retro 90s: Classic Board Pack)
+        </h3>
+        <p data-th="กล่องรวม 7 เกมกระดานไทยและเกมสมุดกราฟยุค 90 ในแอปเดียว: โอเอ็กซ์ (3×3 &amp; 9×9), ลากเส้นปิดกล่อง, หมากฮอสไทยแท้, หมากหนีบ, บันไดงู (1–4 คน), อักษรไขว้ 2 ภาษา และหมากรุกไทย 2.5D พร้อมเสียงเอฟเฟกต์ครบทุกเกม เล่นออฟไลน์ได้ 100% ทั้งกับบอท 3 ระดับและเล่นผลัดตากับครอบครัว"
+           data-en="Seven timeless Thai heritage &amp; 90s paper games in one cozy offline pack: Tic-Tac-Toe (3×3 &amp; 9×9), Dots &amp; Boxes, Authentic Thai Checkers (Mak Hot), Mak Neep, Snakes &amp; Ladders (1–4P), Bilingual Crossword (TH/EN), and 2.5D Thai Chess (Makruk) with custom audio effects. Play 100% offline vs 3-level AI or Pass &amp; Play.">
+          กล่องรวม 7 เกมกระดานไทยและเกมสมุดกราฟยุค 90 ในแอปเดียว: โอเอ็กซ์ (3×3 &amp; 9×9), ลากเส้นปิดกล่อง, หมากฮอสไทยแท้, หมากหนีบ, บันไดงู (1–4 คน), อักษรไขว้ 2 ภาษา และหมากรุกไทย 2.5D พร้อมเสียงเอฟเฟกต์ครบทุกเกม เล่นออฟไลน์ได้ 100% ทั้งกับบอท 3 ระดับและเล่นผลัดตากับครอบครัว
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="tag-pill" data-th="กำลังพัฒนา • Mind Sport ชิปจำลอง 100%" data-en="In Development • 100% Play-Money Mind Sport">กำลังพัฒนา • Mind Sport ชิปจำลอง 100%</span>
+        <h3 data-th="Social Poker — Mind Sport (โป๊กเกอร์กีฬาสมอง)"
+            data-en="Social Poker — Mind Sport">
+          Social Poker — Mind Sport (โป๊กเกอร์กีฬาสมอง)
+        </h3>
+        <p data-th="โต๊ะโป๊กเกอร์ Texas Hold'em กติกาสากล TDA สำหรับตั้งห้องชวนเพื่อนและครอบครัวเล่นฝึกทักษะการวิเคราะห์ (ใช้ชิปจำลอง 100% ไม่มีการเดิมพันเงินจริงหรือแลกคืนเป็นเงินสดใดๆ) รองรับนาฬิกาจับเวลาและระบบไต่ระดับ Blind ทัวร์นาเมนต์"
+           data-en="Private-room No-Limit Texas Hold'em under official TDA tournament rules for friends and families to practice strategy and probability (100% virtual play chips — strictly no real-money wagering, cash-out, or prizes). Includes shot clock and balanced blind levels.">
+          โต๊ะโป๊กเกอร์ Texas Hold'em กติกาสากล TDA สำหรับตั้งห้องชวนเพื่อนและครอบครัวเล่นฝึกทักษะการวิเคราะห์ (ใช้ชิปจำลอง 100% ไม่มีการเดิมพันเงินจริงหรือแลกคืนเป็นเงินสดใดๆ) รองรับนาฬิกาจับเวลาและระบบไต่ระดับ Blind ทัวร์นาเมนต์
+        </p>
+      </div>
     </div>
 
     <h2 class="section-title" data-th="4 มาตรฐานหลักของ WoraWorks Studio" data-en="Our 4 Studio Pillars">4 มาตรฐานหลักของ WoraWorks Studio</h2>
@@ -58,7 +86,7 @@
       <div class="card">
         <h3 data-th="⚡ ลื่นไหลและประหยัดพลังงาน" data-en="⚡ Performance &amp; Battery First">⚡ ลื่นไหลและประหยัดพลังงาน</h3>
         <p data-th="ออกแบบสำหรับมือถือระดับกลางโดยเฉพาะ ตอบสนองไว เครื่องไม่ร้อน แบตไม่ไหล"
-           data-en="Engineered for mid-range devices with crisp animations and event-driven power efficiency.">
+           data-en="Engineered for everyday mid-range devices with crisp animations and event-driven power efficiency.">
           ออกแบบสำหรับมือถือระดับกลางโดยเฉพาะ ตอบสนองไว เครื่องไม่ร้อน แบตไม่ไหล
         </p>
       </div>
@@ -85,41 +113,31 @@
       </div>
     </div>
 
-    <h2 class="section-title" data-th="ติดต่อเรา (Support)" data-en="Contact &amp; Support">ติดต่อเรา (Support)</h2>
+    <h2 class="section-title" data-th="ติดต่อเรา &amp; ศูนย์รับฟังความคิดเห็น" data-en="Contact &amp; Support">ติดต่อเรา &amp; ศูนย์รับฟังความคิดเห็น</h2>
     <div class="card">
-      <p data-th="หากพบปัญหาการใช้งาน ข้อเสนอแนะ หรือสอบถามเรื่องการกู้คืนการซื้อ ติดต่อทีมงานได้ที่:"
-         data-en="For support, bug reports, feedback, or purchase restoration inquiries, contact us at:">
-        หากพบปัญหาการใช้งาน ข้อเสนอแนะ หรือสอบถามเรื่องการกู้คืนการซื้อ ติดต่อทีมงานได้ที่:
+      <p data-th="หากพบปัญหาการใช้งาน มีข้อเสนอแนะเกมที่อยากให้พัฒนาเพิ่ม หรือสอบถามเรื่องการกู้คืนการซื้อ ติดต่อทีมงานได้ที่:"
+         data-en="For support, bug reports, new game suggestions, or purchase restoration inquiries, reach us at:">
+        หากพบปัญหาการใช้งาน มีข้อเสนอแนะเกมที่อยากให้พัฒนาเพิ่ม หรือสอบถามเรื่องการกู้คืนการซื้อ ติดต่อทีมงานได้ที่:
       </p>
-      <p style="margin-top: 8px; font-weight: 800; color: var(--teak-dark);">
-        📧 <a href="mailto:woraworks.studio@gmail.com" style="color: var(--teak);">woraworks.studio@gmail.com</a>
-        &nbsp;•&nbsp;
-        💬 <a href="feedback.html" style="color: var(--forest);" data-th="เปิดหน้าเสนอไอเดีย / แจ้งปัญหา" data-en="Open Centralized Feedback Hub">เปิดหน้าเสนอไอเดีย / แจ้งปัญหา</a>
-        &nbsp;•&nbsp;
-        ▶️ <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener" style="color: #B91C1C;">YouTube @WoraWorksStudio</a>
-      </p>
+      <div class="support-links">
+        <a href="mailto:woraworks.studio@gmail.com" style="color: var(--teak);">📧 woraworks.studio@gmail.com</a>
+        <a href="feedback.html" style="color: var(--forest);" data-th="💬 เปิดหน้าเสนอไอเดีย / แจ้งปัญหา" data-en="💬 Open Centralized Feedback Hub">💬 เปิดหน้าเสนอไอเดีย / แจ้งปัญหา</a>
+        <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener" style="color: #B91C1C;">▶️ YouTube @WoraWorksStudio</a>
+      </div>
     </div>
   </main>
 
   <footer>
-    © 2026 WoraWorks Studio •
-    <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener">YouTube</a> •
-    <a href="feedback.html">Feedback</a> •
-    <a href="privacy.html">Privacy Policy</a> •
-    <a href="terms.html">Terms of Service</a>
+    <span>© 2026 WoraWorks Studio</span>
+    <span class="footer-links">
+      <a href="index.html" data-th="หน้าหลัก" data-en="Home">หน้าหลัก</a>
+      <a href="feedback.html" data-th="เสนอไอเดีย / แจ้งปัญหา" data-en="Feedback">เสนอไอเดีย / แจ้งปัญหา</a>
+      <a href="privacy.html" data-th="นโยบายความเป็นส่วนตัว" data-en="Privacy Policy">นโยบายความเป็นส่วนตัว</a>
+      <a href="terms.html" data-th="ข้อกำหนดการใช้งาน" data-en="Terms of Service">ข้อกำหนดการใช้งาน</a>
+      <a href="https://www.youtube.com/@WoraWorksStudio" target="_blank" rel="noopener">YouTube</a>
+    </span>
   </footer>
 
-  <script>
-    const btn = document.getElementById('langToggle');
-    let lang = 'th';
-    btn.addEventListener('click', () => {
-      lang = lang === 'th' ? 'en' : 'th';
-      document.documentElement.lang = lang;
-      btn.textContent = lang === 'th' ? 'EN' : 'TH';
-      document.querySelectorAll('[data-th]').forEach(el => {
-        el.textContent = el.getAttribute('data-' + lang);
-      });
-    });
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
