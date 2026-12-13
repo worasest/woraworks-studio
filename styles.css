@@ -246,6 +246,8 @@ main {
   padding: 20px 22px;
   border: 1px solid rgba(107, 62, 38, 0.15);
   box-shadow: 0 4px 12px rgba(71, 39, 22, 0.06);
+  display: flex;
+  flex-direction: column;
 }
 
 .card h3 {
@@ -260,8 +262,49 @@ main {
   font-size: 0.95rem;
 }
 
+.card-actions {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 11px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: linear-gradient(135deg, var(--forest), var(--forest-dark));
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(43, 91, 68, 0.18);
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.card-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.card-btn.secondary {
+  background: var(--paper-warm);
+  color: var(--teak-dark);
+  border: 1px solid rgba(107, 62, 38, 0.22);
+  box-shadow: none;
+}
+
+.card-btn.secondary:hover {
+  background: #ECE0C6;
+  filter: none;
+}
+
 .tag-pill {
   display: inline-block;
+  align-self: flex-start;
   font-size: 0.76rem;
   font-weight: 800;
   padding: 3px 10px;
